@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>{{ title }}</h2>
+
+<form method="POST">
+
+    {{ form.hidden_tag() }}
+
+    {% for field in form %}
+
+        {% if field.type not in [
+            'CSRFTokenField',
+            'SubmitField',
+            'BooleanField'
+        ] %}
+
+            <div class="mb-3">
+
+                {{ field.label(class="form-label") }}
+
+                {{ field(class="form-control") }}
+
+                {% for error in field.errors %}
+                    <small class="text-danger">
+                        {{ error }}
+                    </small>
+                {% endfor %}
+
+            </div>
+
+        {% endif %}
+
+    {% endfor %}
+
+    {% if form.is_private is defined %}
+
+        <div class="form-check mb-3">
+            {{ form.is_private(class="form-check-input") }}
+            {{ form.is_private.label(class="form-check-label") }}
+        </div>
+
+    {% endif %}
+
+    {{ form.submit(class="btn btn-success") }}
+
+</form>
+
+{% endblock %}

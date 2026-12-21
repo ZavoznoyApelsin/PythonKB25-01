@@ -1,0 +1,320 @@
+
+/* =========================================
+   BLOG MANAGER — MAIN STYLE
+========================================= */
+
+/* Основные настройки */
+
+body {
+    background-color: #f3f5f8;
+    color: #343a40;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1140px;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar {
+    background: #263445 !important;
+    padding: 13px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: #ffffff !important;
+    margin-right: 35px;
+}
+
+.navbar-nav {
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-nav .nav-link {
+    color: #dce3eb !important;
+    font-size: 14px;
+    padding: 8px 12px !important;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.navbar-nav form {
+    margin: 0;
+}
+
+/* =========================================
+   HEADINGS
+========================================= */
+
+h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #263445;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 25px;
+    font-weight: 650;
+    color: #34495e;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 21px;
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 18px;
+}
+
+h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* =========================================
+   CARDS
+========================================= */
+
+.card {
+    background: #ffffff;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.055);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.09);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card-body p {
+    color: #555f69;
+    margin-bottom: 12px;
+}
+
+.card-body hr {
+    border-color: #e7ebef;
+    margin: 18px 0;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 16px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #3578d4;
+    border-color: #3578d4;
+}
+
+.btn-primary:hover {
+    background-color: #2863b5;
+    border-color: #2863b5;
+}
+
+.btn-success {
+    background-color: #239b67;
+    border-color: #239b67;
+}
+
+.btn-success:hover {
+    background-color: #197c51;
+    border-color: #197c51;
+}
+
+.btn-danger {
+    background-color: #dc4c4c;
+    border-color: #dc4c4c;
+}
+
+.btn-danger:hover {
+    background-color: #bd3535;
+    border-color: #bd3535;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-sm {
+    padding: 5px 11px;
+    font-size: 12px;
+}
+
+/* =========================================
+   FORMS
+========================================= */
+
+.form-control,
+.form-select {
+    border: 1px solid #dce1e7;
+    border-radius: 7px;
+    padding: 9px 12px;
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #80aee8;
+    box-shadow: 0 0 0 3px rgba(53, 120, 212, 0.12);
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 7px;
+    color: #495057;
+}
+
+input[type="file"] {
+    border-radius: 7px;
+    border: 1px solid #dce1e7;
+    padding: 8px;
+}
+
+/* Панель фильтрации */
+
+form.row {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    align-items: center;
+}
+
+/* =========================================
+   BADGES
+========================================= */
+
+.badge {
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 9px;
+    margin-right: 4px;
+}
+
+.bg-secondary {
+    background-color: #788493 !important;
+}
+
+.bg-warning {
+    background-color: #ffc857 !important;
+}
+
+/* =========================================
+   ALERTS
+========================================= */
+
+.alert {
+    border: none;
+    border-radius: 9px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+}
+
+.alert-info {
+    background-color: #e3f2fd;
+    color: #24577c;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    color: #725619;
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* =========================================
+   TEXT AND DATES
+========================================= */
+
+small {
+    color: #89939e;
+    font-size: 12px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar-brand {
+        font-size: 19px;
+        margin-right: 10px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+        padding-top: 10px;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+
+    form.row {
+        padding: 15px;
+    }
+
+    form.row > div {
+        margin-bottom: 12px;
+    }
+
+    .btn {
+        margin-bottom: 5px;
+    }
+}

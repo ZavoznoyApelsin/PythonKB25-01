@@ -1,0 +1,14 @@
+{
+    "admin": {
+        "password_hash": "scrypt:32768:8:1$HATRw3FTglRz0LEp$1f570d3d58a6eb411c081a98fa53c0980e8adff9a0a652c7cd4b93487509ce55e35c7748ca9e39f15849fbe38521479ff3b84371d1f9505462e6f4e121a37651",
+        "role": "admin",
+        "created_at": "2026-12-01 10:45:14",
+        "last_login": "2026-12-06 16:45:13"
+    },
+    "OlegAnapa2007": {
+        "password_hash": "scrypt:32768:8:1$K1I8PDpOi88noytB$0a85def17464b910fcbd499bb2bcdc2d0012d54d3b67f468e0803d75f3b061c0c2fc73b0fe32594d699d2726b704b7a8045dec49d6700e0b6a0122c209b8fec7",
+        "role": "user",
+        "created_at": "2026-12-01 10:46:18",
+        "last_login": "2026-12-06 16:46:18"
+    }
+}

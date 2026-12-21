@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Управление категориями</h2>
+
+<form method="POST">
+
+    {{ form.hidden_tag() }}
+
+    {{ form.name(class="form-control mb-2",
+                 placeholder="Название категории") }}
+
+    {{ form.submit(class="btn btn-success") }}
+
+</form>
+
+<hr>
+
+{% for item in items %}
+
+    <div class="card mb-2">
+        <div class="card-body">
+
+            {{ item.name }}
+
+            <a href="{{ url_for(
+                'main.edit_category',
+                category_id=item.id
+            ) }}" class="btn btn-primary btn-sm">
+                Изменить
+            </a>
+
+            <form method="POST"
+                  action="{{ url_for(
+                      'main.delete_category',
+                      category_id=item.id
+                  ) }}"
+                  class="d-inline">
+
+                <input type="hidden"
+                       name="csrf_token"
+                       value="{{ csrf_token() }}">
+
+                <button class="btn btn-danger btn-sm">
+                    Удалить
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+{% endfor %}
+
+{% endblock %}
